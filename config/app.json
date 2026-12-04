@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "KYY PROJECT",
+  "packageName": "com.web2apk.kyyproject97k1",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "file_manager",
+    "wake_lock"
+  ]
 }
